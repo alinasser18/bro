@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identity: Who We Are | By Ali Nasser</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.75)),
+    url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-family:'Montserrat',sans-serif;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:#f4b400;
+    color:black;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#1e3a5f;
+    z-index:999;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    font-family:'Montserrat';
+    font-size:2.4rem;
+    color:#1e3a5f;
+    margin-bottom:20px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#1e3a5f;
+    margin-bottom:10px;
+}
+
+.highlight{
+    background:#1e3a5f;
+    color:white;
+    text-align:center;
+}
+
+.highlight h2{
+    color:white;
+}
+
+.quiz{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    max-width:700px;
+    margin:auto;
+}
+
+button{
+    background:#1e3a5f;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin-top:15px;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+#result{
+    margin-top:15px;
+    font-weight:bold;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+<h1>IDENTITY: WHO WE ARE</h1>
+<p>
+Exploring how culture, behavior, relationships, and personal choices shape who we are and how we express ourselves.
+</p>
+<a href="#identity" class="btn">Explore</a>
+</div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#identity">Identity</a></li>
+<li><a href="#culture">Culture</a></li>
+<li><a href="#behavior">Behavior</a></li>
+<li><a href="#relationships">Relationships</a></li>
+<li><a href="#ib">IB Skills</a></li>
+<li><a href="#quiz">Quiz</a></li>
+</ul>
+</nav>
+
+<section id="identity">
+<h2 class="section-title">What is Identity?</h2>
+<p>
+Identity is the combination of characteristics, experiences, beliefs, values, and relationships that make each person unique.
+It develops throughout life and continues to change as we grow and learn.
+</p>
+
+<div class="card-container">
+<div class="card">
+<h3>Connection</h3>
+<p>Different aspects of identity are connected and influence each other.</p>
+</div>
+
+<div class="card">
+<h3>Perspective</h3>
+<p>People view and express identity differently depending on their experiences.</p>
+</div>
+
+<div class="card">
+<h3>Personal Growth</h3>
+<p>Identity evolves as we learn new skills and experiences.</p>
+</div>
+</div>
+</section>
+
+<section id="culture" class="highlight">
+<h2 class="section-title">Culture & Social Standards</h2>
+
+<p>
+Cultural traditions, family values, language, religion, and social expectations influence how we introduce ourselves and express our identity.
+</p>
+
+<br>
+
+<p>
+What is accepted in one culture may be different in another. Understanding different perspectives helps us become more open-minded global citizens.
+</p>
+</section>
+
+<section id="behavior">
+<h2 class="section-title">How Behavior Shapes Identity</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Actions Matter</h3>
+<p>People often understand our identity through our actions and choices.</p>
+</div>
+
+<div class="card">
+<h3>Leadership</h3>
+<p>Taking initiative can make others view us as responsible and confident.</p>
+</div>
+
+<div class="card">
+<h3>Kindness</h3>
+<p>Helping others can shape a positive understanding of who we are.</p>
+</div>
+
+</div>
+</section>
+
+<section id="relationships">
+<h2 class="section-title">Relationships & Identity</h2>
+
+<p>
+Friends, family, teachers, and communities influence our beliefs, values, and interests. Through relationships, we learn more about ourselves and develop a stronger sense of identity.
+</p>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Family</h3>
+<p>Provides traditions, values, and support.</p>
+</div>
+
+<div class="card">
+<h3>Friends</h3>
+<p>Influence interests, confidence, and perspectives.</p>
+</div>
+
+<div class="card">
+<h3>Community</h3>
+<p>Helps shape belonging and social identity.</p>
+</div>
+
+</div>
+</section>
+
+<section id="ib" class="highlight">
+<h2 class="section-title">IB Learner Profile & ATL Skills</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Knowledgeable</h3>
+<p>Understanding different cultures and perspectives.</p>
+</div>
+
+<div class="card">
+<h3>Risk-Takers</h3>
+<p>Expressing ourselves confidently and trying new experiences.</p>
+</div>
+
+<div class="card">
+<h3>Open-Minded</h3>
+<p>Respecting diverse identities and viewpoints.</p>
+</div>
+
+<div class="card">
+<h3>Social Skills</h3>
+<p>Developing social-emotional intelligence and positive relationships.</p>
+</div>
+
+</div>
+</section>
+
+<section id="quiz">
+<h2 class="section-title">Identity Reflection Quiz</h2>
+
+<div class="quiz">
+
+<p><strong>What influences your identity the most?</strong></p>
+
+<input type="radio" name="identity" value="Culture"> Culture<br>
+<input type="radio" name="identity" value="Family"> Family<br>
+<input type="radio" name="identity" value="Friends"> Friends<br>
+<input type="radio" name="identity" value="Experiences"> Experiences<br>
+
+<button onclick="showResult()">Submit</button>
+
+<p id="result"></p>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Conclusion</h2>
+
+<p>
+Identity is shaped by culture, behavior, relationships, and personal experiences. By understanding different perspectives and building strong connections, we gain a deeper understanding of ourselves and others.
+</p>
+</section>
+  <section id="gallery">
+    <h2 class="section-title">Identity Around the World</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80"
+                 alt="Culture"
+                 style="width:100%; border-radius:10px; margin-bottom:15px;">
+
+            <h3>Culture</h3>
+
+            <p>
+                Traditions, language, beliefs, and customs influence how people express themselves.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+                 alt="Relationships"
+                 style="width:100%; border-radius:10px; margin-bottom:15px;">
+
+            <h3>Relationships</h3>
+
+            <p>
+                Friends, family, and communities help shape our understanding of ourselves.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+                 alt="Education"
+                 style="width:100%; border-radius:10px; margin-bottom:15px;">
+
+            <h3>Education</h3>
+
+            <p>
+                Learning new ideas and perspectives contributes to personal growth and identity.
+            </p>
+        </div>
+
+    </div>
+</section>
+<section <section id="egyptian-culture" style="background:linear-gradient(135deg,#CE1126,#FFFFFF,#000000); padding:80px 10%;">
+
+<div style="background:rgba(255,255,255,0.96); padding:40px; border-radius:20px; box-shadow:0 5px 20px rgba(0,0,0,.15);">
+
+<h2 class="section-title" style="text-align:center;">
+🇪🇬 Egyptian Culture & Heritage
+</h2>
+
+<p style="text-align:center; font-size:18px; margin-bottom:35px;">
+Egypt has one of the oldest and richest cultures in the world. Its heritage connects modern Egyptians to thousands of years of history, traditions, values, and achievements. Egyptian culture continues to influence people's identity through family, language, customs, food, celebrations, and national pride.
+</p>
+
+<div class="card-container">
+
+<div class="card">
+<h3>🏺 Ancient Egyptian Civilization</h3>
+<p>
+Ancient Egypt was one of the world's greatest civilizations. The pyramids, temples, hieroglyphics, and discoveries in science, mathematics, and engineering still inspire people today. These achievements remind Egyptians of their strong historical roots and contribute to a sense of national identity and pride.
+</p>
+</div>
+
+<div class="card">
+<h3>🗣️ Language & Communication</h3>
+<p>
+Arabic is the official language of Egypt and plays an important role in culture and identity. Language helps people share stories, traditions, beliefs, and values. Egyptian expressions, songs, poetry, and storytelling strengthen cultural connections between generations.
+</p>
+</div>
+
+<div class="card">
+<h3>👨‍👩‍👧‍👦 Family Values</h3>
+<p>
+Family is at the heart of Egyptian culture. Respect for parents, caring for relatives, and spending time together are important traditions. These relationships help shape behavior, attitudes, and personal identity from an early age.
+</p>
+</div>
+
+<div class="card">
+<h3>🎉 Traditions & Celebrations</h3>
+<p>
+Egyptians celebrate many cultural and religious occasions throughout the year. Family gatherings, traditional foods, decorations, and community activities help preserve cultural heritage while bringing people together and strengthening social connections.
+</p>
+</div>
+
+<div class="card">
+<h3>🍽️ Food & Daily Life</h3>
+<p>
+Traditional Egyptian foods such as koshari, ful medames, and mahshi reflect the country's history and way of life. Food is more than nourishment—it is a way to share culture, hospitality, and family traditions with others.
+</p>
+</div>
+
+<div class="card">
+<h3>🌍 Heritage & Modern Identity</h3>
+<p>
+Today, Egyptians balance ancient traditions with modern life. Technology, education, and globalization introduce new ideas, while cultural heritage continues to shape values, beliefs, and identity. This connection between the past and present helps Egyptians understand who they are and where they come from.
+</p>
+</div>
+
+</div>
+
+<div style="margin-top:40px; padding:25px; background:#f5f7fa; border-radius:15px;">
+
+<h3 style="color:#1e3a5f;">🔗 Connection to Identity</h3>
+
+<p>
+Egyptian culture demonstrates the concepts of <strong>Connection</strong> and <strong>Perspective</strong>. Connections to family, history, traditions, and community help shape personal identity. Different perspectives allow people to understand and appreciate the diverse ways Egyptians express themselves while remaining connected to their heritage.
+</p>
+
+</div>
+
+<div style="margin-top:25px; padding:25px; background:#f5f7fa; border-radius:15px;">
+
+<h3 style="color:#1e3a5f;">💭 Personal Reflection</h3>
+
+<p>
+As an Egyptian student, my culture and heritage are important parts of my identity. The history of Egypt, the Arabic language, family traditions, and national values help shape who I am. Learning about my heritage helps me appreciate my culture, understand my connections with others, and become more open-minded toward different perspectives around the world.
+</p>
+
+</div>
+
+</div>
+</section>
+<footer>
+<footer>
+    <div style="max-width:900px; margin:auto;">
+
+        <h3 style="font-size:28px; margin-bottom:10px;">
+            Created by Ali Nasser
+        </h3>
+
+        <p>
+            PYP Identity Project | Connection • Perspective • Behavior • Relationships
+        </p>
+
+        <hr style="margin:25px auto; width:60%; border:1px solid rgba(255,255,255,0.2);">
+
+        <h4 style="margin-bottom:15px;">Special Thanks & Credits</h4>
+
+        <p>Mr. Gamal Abdeen</p>
+        <p>Mrs. Nagwa Tahawy</p>
+        <p>EIS School</p>
+
+        <hr style="margin:25px auto; width:60%; border:1px solid rgba(255,255,255,0.2);">
+
+        <p>
+            This website explores how identity is shaped by culture,
+            behavior, relationships, perspectives, and personal experiences.
+        </p>
+
+        <br>
+
+        <p>© 2026 Ali Nasser. All Rights Reserved.</p>
+
+    </div>
+</footer>
